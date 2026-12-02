@@ -6,18 +6,18 @@ log-level: info
 proxies:
 - name: 🇨🇿 CZ 01 - xiaohe
   type: vless
-  server: leviko-nl0341.shopingggg.ir
-  port: 2083
-  uuid: 351a6c8f-82cd-4f0e-a91b-d94a03878d3e
+  server: 162.159.152.4
+  port: 443
+  uuid: f2a73750-3087-48ff-a763-1348c15dce68
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: speedtestmark.com
+  servername: rayan-007.maxima.dpdns.org
   network: ws
   ws-opts:
-    path: /vless-ws
+    path: /
     headers:
-      Host: leviko-nl0341.shopingggg.ir
+      Host: rayan-007.maxima.dpdns.org
 proxy-groups:
 - name: PROXIES
   type: select
