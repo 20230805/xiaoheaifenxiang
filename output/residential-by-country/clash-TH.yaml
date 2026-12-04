@@ -4,29 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇻🇳 VN 01 - xiaohe
+- name: 🇹🇭 TH 01 (家宽) - xiaohe
   type: vless
-  server: kir3.crackerbinam.org
-  port: 56026
-  uuid: a1f0cbb8-c74a-4c27-b881-7b14d96aece1
+  server: 188.114.97.1
+  port: 443
+  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls
-  servername: www.cloudflare.com
-  client-fingerprint: random
+  servername: orc.a56.me
+  network: ws
+  ws-opts:
+    path: /cdnws
+    headers:
+      Host: orc.a56.me
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇻🇳 VN 01 - xiaohe
+  - 🇹🇭 TH 01 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇻🇳 VN 01 - xiaohe
+  - 🇹🇭 TH 01 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
