@@ -21,10 +21,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 82.47.142.6
 - name: 🇭🇷 HR 03 - xiaohe
   type: ss
-  server: 82.47.142.9
+  server: leviko-hr8386.shopingggg.ir
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
