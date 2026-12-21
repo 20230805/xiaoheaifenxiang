@@ -21,7 +21,7 @@ proxies:
   udp: true
 - name: 🇻🇳 VN 03 - xiaohe
   type: ss
-  server: 123.31.38.177
+  server: 171.244.3.121
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
